@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116962455058",
+    "project_id": "shoppy-app-exam",
+    "storage_bucket": "shoppy-app-exam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116962455058:android:b5bfdcf83b1089300fb2cb",
+        "android_client_info": {
+          "package_name": "com.example.shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6Kpm5WKj6N8VF8SDReSWh_Rf1Y_fmyQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
